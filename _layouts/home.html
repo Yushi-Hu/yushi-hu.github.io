@@ -104,6 +104,7 @@
  }
 
  .model-entry {
+     scroll-margin-top: 16px;
      margin-bottom: 24px;
      border: 1px solid #e9e9e9;
      border-radius: 8px;
@@ -121,16 +122,8 @@
  .model-media video {
      display: block;
      width: 100%;
-     border: 0;
- }
-
- .model-media video {
-     aspect-ratio: 16 / 9;
-     object-fit: cover;
- }
-
- .model-media img {
      height: auto;
+     border: 0;
  }
 
  .model-text {
@@ -164,9 +157,13 @@
      font-style: italic;
  }
 
- .model-link {
+ .model-link,
+ .model-jump {
      color: #285095;
      text-decoration: none;
+ }
+
+ .model-link {
      font-size: 10pt;
  }
 
@@ -174,7 +171,9 @@
 
  <p class="noindent">
 
-    Hi! I'm Yushi Hu (胡雨石), a research scientist at Meta SuperIntelligence Labs, focusing on world models and multimodal RL. I am a core contributor to Muse-Image and Muse-Video.
+    Hi! I'm Yushi Hu (胡雨石), a research scientist at Meta Superintelligence Labs working on world models and multimodal RL.
+    I am a core contributor to Muse-Image and Muse-Video. Our latest releases are
+    <a class="model-jump" href="#muse-video-2">Muse Video 2</a> and <a class="model-jump" href="#muse-image-2">Muse Image 2</a>.
     <br><br>
 
     I received my PhD from the University of Washington,
@@ -243,16 +242,44 @@ and Prof. <a href="http://info.phys.tsinghua.edu.cn/henucl/ning.htm" style="colo
 
 
 
- <h3 style="font-weight: 500">Models</h3>
+ <h3 id="models" style="font-weight: 500">Models</h3>
  <hr>
+
+    <div class="model-entry" id="muse-video-2">
+        <div class="model-media">
+            <video src="images/muse-video-2.mp4" poster="images/muse-video-2-poster.jpg" width="480" height="360"
+                   aria-label="A woman walks past a flower stall into a sunlit square in 1970s Paris."
+                   autoplay muted loop playsinline controls preload="metadata"></video>
+        </div>
+        <div class="model-text">
+            <span class="model-title">Muse Video 2</span>
+            <span class="model-tag">Meta Superintelligence Labs &middot;&nbsp;<time datetime="2026-12">December&nbsp;2026</time></span>
+            <p class="model-description">As of December 2026, Muse Video 2 sets the state of the art in video generation, ranking first on 5 of 6 benchmarks across Arena, DesignArena, and Artificial Analysis. It supports text-to-video and reference-to-video generation, video editing, and video extension.</p>
+            <p class="model-role">“Paris, 16mm” by <a class="model-link" href="https://x.com/techhalla">@techhalla</a>.</p>
+            <a class="model-link" href="https://research.meta.ai/blog/muse-video2-and-image2">Blog post &rarr;</a>
+        </div>
+    </div>
+
+    <div class="model-entry" id="muse-image-2">
+        <div class="model-media">
+            <img src="images/muse-image-2.jpg" width="1400" height="933" loading="lazy"
+                 alt="A herd of origami deer casts long blue shadows across a snowy mountain valley at sunrise.">
+        </div>
+        <div class="model-text">
+            <span class="model-title">Muse Image 2</span>
+            <span class="model-tag">Meta Superintelligence Labs &middot;&nbsp;<time datetime="2026-12">December&nbsp;2026</time></span>
+            <p class="model-description">Muse Image 2 is a Pareto-optimal model for general-purpose image generation and filmmaking. At $0.01 per image, it ranks #1 on Higgsfield Arena and #3 on the Multi-Image Editing Arena.</p>
+            <a class="model-link" href="https://research.meta.ai/blog/muse-video2-and-image2">Blog post &rarr;</a>
+        </div>
+    </div>
 
     <div class="model-entry">
         <div class="model-media">
-            <video src="images/muse-video.mp4" autoplay muted loop playsinline controls preload="metadata"></video>
+            <video src="images/muse-video.mp4" width="1280" height="720" autoplay muted loop playsinline controls preload="metadata"></video>
         </div>
         <div class="model-text">
             <span class="model-title">Muse-Video</span>
-            <span class="model-tag">Meta Superintelligence Labs</span>
+            <span class="model-tag">Meta Superintelligence Labs &middot;&nbsp;<time datetime="2026-07">July&nbsp;2026</time></span>
             <p class="model-description">Top-3 video-audio generation model as of July 2026.</p>
             <p class="model-role">Core contributor in post-training.</p>
             <a class="model-link" href="https://ai.meta.com/blog/introducing-muse-image-muse-video-msl/">Blog post &rarr;</a>
@@ -265,7 +292,7 @@ and Prof. <a href="http://info.phys.tsinghua.edu.cn/henucl/ning.htm" style="colo
         </div>
         <div class="model-text">
             <span class="model-title">Muse-Image</span>
-            <span class="model-tag">Meta Superintelligence Labs</span>
+            <span class="model-tag">Meta Superintelligence Labs &middot;&nbsp;<time datetime="2026-07">July&nbsp;2026</time></span>
             <p class="model-description">Agentic image generation model with state-of-the-art agentic tool-use and self-refinement abilities.</p>
             <p class="model-role">Core contributor in post-training.</p>
             <a class="model-link" href="https://ai.meta.com/blog/introducing-muse-image-muse-video-msl/">Blog post &rarr;</a>
@@ -293,7 +320,7 @@ and Prof. <a href="http://info.phys.tsinghua.edu.cn/henucl/ning.htm" style="colo
                     style="font-size: 12pt; color: #285095; text-decoration: none"> Multimodal RewardBench 2: Evaluating Omni Reward Models for Interleaved Text and Image </a> <br> </span>
             <span style="line-height:170%"> <b>Yushi Hu*</b>, Reyhane Askari-Hemmat*, Melissa Hall, Emily Dinan, Luke Zettlemoyer, Marjan Ghazvininejad</span>
             <br>
-            <span style="line-height:170%"> <i>Preprint 2025</i> </span>
+            <span style="line-height:170%"> <i>CVPR 2026</i> </span>
             <br>
             [<a href="https://arxiv.org/abs/2512.16899" style="color: #285095; text-decoration: none">paper</a>]
             [<a href="https://github.com/facebookresearch/MMRB2" style="color: #285095; text-decoration: none">code & data</a>]
