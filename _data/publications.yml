@@ -1,0 +1,103 @@
+- title: 'Multimodal RewardBench 2: Evaluating Omni Reward Models for Interleaved Text and Image'
+  url: https://github.com/facebookresearch/MMRB2
+  venue: CVPR 2026
+  authors: Yushi Hu*, Reyhane Askari-Hemmat*, Melissa Hall, Emily Dinan, Luke Zettlemoyer, Marjan Ghazvininejad
+  summary: A benchmark for reward models that advance SOTA omni models (e.g., Nano Banana).
+  figure: images/MMRB.jpg
+  thumbnail: mmrb.webp
+  width: 513
+  height: 465
+  links:
+  - label: Paper
+    url: https://arxiv.org/abs/2512.16899
+  - label: Code & data
+    url: https://github.com/facebookresearch/MMRB2
+  - label: Dataset
+    url: https://huggingface.co/datasets/rl-research/multimodal-rewardbench-2
+- title: 'Visual Sketchpad: Sketching as a Visual Chain of Thought for Multimodal Language Models'
+  url: https://arxiv.org/abs/2406.09403
+  venue: NeurIPS 2024
+  authors: Yushi Hu*, Weijia Shi*, Xingyu Fu, Dan Roth, Mari Ostendorf, Luke Zettlemoyer, Noah A. Smith, Ranjay Krishna
+  summary: Proposes "thinking with images." Enables multimodal LLMs to generate images during reasoning, improving
+    math, vision, and spatial reasoning tasks.
+  figure: images/sketchpad.jpg
+  thumbnail: sketchpad.webp
+  width: 530
+  height: 278
+  links:
+  - label: Paper
+    url: https://arxiv.org/abs/2406.09403
+  - label: Code
+    url: https://github.com/Yushi-Hu/VisualSketchpad
+  - label: Project
+    url: https://visualsketchpad.github.io/
+- title: 'BLINK: Multimodal Large Language Models Can See but Not Perceive'
+  url: https://arxiv.org/abs/2404.12390
+  venue: ECCV 2024
+  authors: Xingyu Fu*, Yushi Hu*, Bangzheng Li, Yu Feng, Haoyu Wang, Xudong Lin, Dan Roth, Noah A. Smith, Wei-Chiu
+    Ma, Ranjay Krishna
+  summary: A benchmark revealing that multimodal LLMs struggle with core visual perception tasks that humans find
+    trivial.
+  figure: images/blink.png
+  thumbnail: blink.webp
+  width: 530
+  height: 323
+  links:
+  - label: Paper
+    url: https://arxiv.org/abs/2404.12390
+  - label: Project
+    url: https://zeyofu.github.io/blink/
+  - label: Code
+    url: https://github.com/zeyofu/BLINK_Benchmark
+  - label: Dataset
+    url: https://huggingface.co/datasets/BLINK-Benchmark/BLINK
+- title: 'Visual Program Distillation: Distilling Tools and Programmatic Reasoning into Vision-Language Models'
+  url: https://arxiv.org/abs/2312.03052
+  venue: CVPR 2024 (Oral)
+  authors: Yushi Hu, Otilia Stretcu, Chun-Ta Lu, Krishnamurthy Viswanathan, Kenji Hata, Enming Luo, Ranjay Krishna,
+    Ariel Fuxman
+  summary: Distills tool usage and programmatic reasoning from visual programs into end-to-end vision-language models.
+  figure: images/visualprogramdistillation.jpg
+  thumbnail: visualprogramdistillation.webp
+  width: 530
+  height: 415
+  links:
+  - label: Paper
+    url: https://arxiv.org/abs/2312.03052
+  - label: Project
+    url: https://visual-program-distillation.github.io/
+- title: Fine-Grained Human Feedback Gives Better Rewards for Language Model Training
+  url: https://arxiv.org/abs/2306.01693
+  venue: NeurIPS 2023 (Spotlight)
+  authors: Zeqiu Wu*, Yushi Hu*, Weijia Shi, Nouha Dziri, Alane Suhr, Prithviraj Ammanabrolu, Noah A. Smith, Mari
+    Ostendorf, Hannaneh Hajishirzi
+  summary: Fine-grained feedback on sub-sentences enables better reward models and more effective RLHF training.
+  figure: images/finegrainedrlhf.png
+  thumbnail: finegrainedrlhf.webp
+  width: 352
+  height: 465
+  links:
+  - label: Paper
+    url: https://arxiv.org/abs/2306.01693
+  - label: Project
+    url: https://FineGrainedRLHF.github.io/
+  - label: Code & data
+    url: https://github.com/allenai/FineGrainedRLHF
+- title: 'TIFA: Accurate and Interpretable Text-to-Image Faithfulness Evaluation with Question Answering'
+  url: https://arxiv.org/abs/2303.11897
+  venue: ICCV 2023
+  authors: Yushi Hu, Benlin Liu, Jungo Kasai, Yizhong Wang, Mari Ostendorf, Ranjay Krishna, Noah A. Smith
+  summary: The first paper proposing to evaluate image generation with multimodal LLMs.
+  figure: images/tifa.png
+  thumbnail: tifa.webp
+  width: 513
+  height: 287
+  links:
+  - label: Paper
+    url: https://arxiv.org/abs/2303.11897
+  - label: Project
+    url: https://tifa-benchmark.github.io/
+  - label: Code & data
+    url: https://github.com/Yushi-Hu/tifa
+  - label: Poster
+    url: misc/TIFA_poster_new.pdf

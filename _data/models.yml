@@ -1,0 +1,46 @@
+- name: Muse Video 2
+  id: muse-video-2
+  date: '2026-12-01'
+  blog: https://research.meta.ai/blog/muse-video2-and-image2
+  description: As of December 2026, Muse Video 2 sets the state of the art in video generation, ranking first on 5
+    of 6 benchmarks across Arena, DesignArena, and Artificial Analysis. It supports text-to-video and reference-to-video
+    generation, video editing, and video extension.
+  video: images/muse-video-2.mp4
+  poster: images/muse-video-2-poster.jpg
+  width: 480
+  height: 360
+  alt: A woman walks past a flower stall into a sunlit square in 1970s Paris.
+  credit: “Paris, 16mm” by <a href="https://x.com/techhalla">@techhalla</a>
+- name: Muse Image 2
+  id: muse-image-2
+  date: '2026-12-01'
+  blog: https://research.meta.ai/blog/muse-video2-and-image2
+  description: 'Muse Image 2 is a Pareto-optimal model for general-purpose image generation and filmmaking. At $0.01
+    per image, it ranks #1 on Higgsfield Arena and #3 on the Multi-Image Editing Arena.'
+  image: images/muse-image-2.jpg
+  thumbnail: muse-image-2.webp
+  width: 1040
+  height: 693
+  alt: A herd of origami deer casts long blue shadows across a snowy mountain valley at sunrise.
+- name: Muse-Video
+  id: muse-video
+  date: '2026-07-01'
+  blog: https://ai.meta.com/blog/introducing-muse-image-muse-video-msl/
+  description: Top-3 video-audio generation model as of July 2026.
+  video: images/muse-video.mp4
+  poster: images/home/muse-video.webp
+  width: 1280
+  height: 720
+  alt: A panda tumbles down a grassy hillside.
+  credit: Core contributor in post-training.
+- name: Muse-Image
+  id: muse-image
+  date: '2026-07-01'
+  blog: https://ai.meta.com/blog/introducing-muse-image-muse-video-msl/
+  description: Agentic image generation model with state-of-the-art agentic tool-use and self-refinement abilities.
+  image: images/muse-image.png
+  thumbnail: muse-image.webp
+  width: 900
+  height: 817
+  alt: Illustration of a cyclist passing three friends on a park bench, with the reference images below.
+  credit: Core contributor in post-training.
