@@ -32,7 +32,6 @@
   width: 1280
   height: 720
   alt: A panda tumbles down a grassy hillside.
-  credit: Core contributor in post-training.
 - name: Muse-Image
   id: muse-image
   date: '2026-07-01'
@@ -43,4 +42,3 @@
   width: 900
   height: 817
   alt: Illustration of a cyclist passing three friends on a park bench, with the reference images below.
-  credit: Core contributor in post-training.
